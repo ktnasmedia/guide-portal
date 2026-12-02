@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:18:47.854285",
+  "generated_at": "2026-12-02T14:49:20.940547",
   "source": "tvingads.com/content",
   "items": [
     {
@@ -2399,418 +2399,6 @@
       }
     },
     {
-      "content_id": "tvingads-tving-보검매직컬2",
-      "title": "보검매직컬2",
-      "title_original": null,
-      "poster_url": "https://framerusercontent.com/images/Y9qdYJ3eRcDeSL5Dy3ChGFVIcJI.webp",
-      "cast": [
-        "박보검",
-        "이상이"
-      ],
-      "release_date": "2026-11-29",
-      "release_year": 2026,
-      "release_quarter": "2026 Q4",
-      "summary": null,
-      "content_type": "예능",
-      "genres": [
-        "예능",
-        "리얼리티 #힐링"
-      ],
-      "rating": "15",
-      "ott": "tving",
-      "is_original": true,
-      "availability_status": null,
-      "source_badge": "T ONLY",
-      "trailer_url": null,
-      "_meta": {
-        "sources": {
-          "_all": "tvingads"
-        },
-        "confidence": "confirmed",
-        "last_updated": "2026-12-01",
-        "needs_review": false
-      }
-    },
-    {
-      "content_id": "tvingads-tving-무쇠소녀단3",
-      "title": "무쇠소녀단3",
-      "title_original": null,
-      "poster_url": "https://framerusercontent.com/images/HINRlQyjaKEKa1dZsVa88QoE.webp",
-      "cast": [
-        "설인아",
-        "금새록",
-        "한지현",
-        "연우",
-        "김동현"
-      ],
-      "release_date": "2026-11-26",
-      "release_year": 2026,
-      "release_quarter": "2026 Q4",
-      "summary": "달려라! 추월하라! 그리고 허벅지가 터질 때까지 버텨라! 무쇠소녀단의 피, 땀, 눈물이 담긴 빙판 위 쇼트트랙 도전기! 과연 무쇠소녀단은 5개월 만에 쇼트트랙 계주 금메달을 차지할 수 있을까?",
-      "content_type": "예능",
-      "genres": [
-        "예능",
-        "서바이벌"
-      ],
-      "rating": null,
-      "ott": "tving",
-      "is_original": false,
-      "availability_status": null,
-      "source_badge": "T",
-      "trailer_url": "https://youtu.be/E6IHv8jXl6A?si=_82rEdlddLlS4QYR",
-      "_meta": {
-        "sources": {
-          "_all": "tvingads"
-        },
-        "confidence": "confirmed",
-        "last_updated": "2026-12-01",
-        "needs_review": false
-      }
-    },
-    {
-      "content_id": "tvingads-tving-문무",
-      "title": "문무",
-      "title_original": null,
-      "poster_url": "https://framerusercontent.com/images/HM90TbXtonQmb08rKdJLEXLnk.webp",
-      "cast": [
-        "이현욱",
-        "장혁",
-        "김강우",
-        "박성웅",
-        "정웅인",
-        "조성하"
-      ],
-      "release_date": "2026-11-14",
-      "release_year": 2026,
-      "release_quarter": "2026 Q4",
-      "summary": "600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마",
-      "content_type": "드라마",
-      "genres": [
-        "드라마",
-        "시대극 #역사"
-      ],
-      "rating": "15",
-      "ott": "tving",
-      "is_original": false,
-      "availability_status": null,
-      "source_badge": "T/W",
-      "trailer_url": "https://youtu.be/QjRZooK6nRg?si=_B3I5pQcbyrZxQp1",
-      "_meta": {
-        "sources": {
-          "_all": "tvingads"
-        },
-        "confidence": "confirmed",
-        "last_updated": "2026-12-01",
-        "needs_review": false
-      }
-    },
-    {
-      "content_id": "tvingads-wavve-문무",
-      "title": "문무",
-      "title_original": null,
-      "poster_url": "https://framerusercontent.com/images/HM90TbXtonQmb08rKdJLEXLnk.webp",
-      "cast": [
-        "이현욱",
-        "장혁",
-        "김강우",
-        "박성웅",
-        "정웅인",
-        "조성하"
-      ],
-      "release_date": "2026-11-14",
-      "release_year": 2026,
-      "release_quarter": "2026 Q4",
-      "summary": "600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마",
-      "content_type": "드라마",
-      "genres": [
-        "드라마",
-        "시대극 #역사"
-      ],
-      "rating": "15",
-      "ott": "wavve",
-      "is_original": false,
-      "availability_status": null,
-      "source_badge": "T/W",
-      "trailer_url": "https://youtu.be/QjRZooK6nRg?si=_B3I5pQcbyrZxQp1",
-      "_meta": {
-        "sources": {
-          "_all": "tvingads"
-        },
-        "confidence": "confirmed",
-        "last_updated": "2026-12-01",
-        "needs_review": false
-      }
-    },
-    {
-      "content_id": "tvingads-tving-신인감독김연경2",
-      "title": "신인감독 김연경2",
-      "title_original": null,
-      "poster_url": "https://framerusercontent.com/images/xUGrbkTzq2mrpjdtoJ4DQb7Ccfo.webp",
-      "cast": [],
-      "release_date": "2026-10-11",
-      "release_year": 2026,
-      "release_quarter": "2026 Q4",
-      "summary": "신인감독' 김연경이 이제는 '경력감독'이 되어 돌아왔다! 더 막강해진 상대와 치열하게 맞서 원더독스의 가치를 세상에 증명하라!",
-      "content_type": "예능",
-      "genres": [
-        "예능",
-        "스포츠 #서바이벌",
-        "김연경"
-      ],
-      "rating": null,
-      "ott": "tving",
-      "is_original": false,
-      "availability_status": null,
-      "source_badge": "전체/T/W",
-      "trailer_url": "https://youtu.be/rZG6EjRwHXc?si=rKXCwEZRAr2JMtEq",
-      "_meta": {
-        "sources": {
-          "_all": "tvingads"
-        },
-        "confidence": "confirmed",
-        "last_updated": "2026-12-01",
-        "needs_review": false
-      }
-    },
-    {
-      "content_id": "tvingads-wavve-신인감독김연경2",
-      "title": "신인감독 김연경2",
-      "title_original": null,
-      "poster_url": "https://framerusercontent.com/images/xUGrbkTzq2mrpjdtoJ4DQb7Ccfo.webp",
-      "cast": [],
-      "release_date": "2026-10-11",
-      "release_year": 2026,
-      "release_quarter": "2026 Q4",
-      "summary": "신인감독' 김연경이 이제는 '경력감독'이 되어 돌아왔다! 더 막강해진 상대와 치열하게 맞서 원더독스의 가치를 세상에 증명하라!",
-      "content_type": "예능",
-      "genres": [
-        "예능",
-        "스포츠 #서바이벌",
-        "김연경"
-      ],
-      "rating": null,
-      "ott": "wavve",
-      "is_original": false,
-      "availability_status": null,
-      "source_badge": "전체/T/W",
-      "trailer_url": "https://youtu.be/rZG6EjRwHXc?si=rKXCwEZRAr2JMtEq",
-      "_meta": {
-        "sources": {
-          "_all": "tvingads"
-        },
-        "confidence": "confirmed",
-        "last_updated": "2026-12-01",
-        "needs_review": false
-      }
-    },
-    {
-      "content_id": "tvingads-wavve-내새끼의연애3",
-      "title": "내 새끼의 연애3",
-      "title_original": null,
-      "poster_url": "https://framerusercontent.com/images/gaU6hgquybGdkigZZ6Z9vycSuYM.webp",
-      "cast": [],
-      "release_date": "2026-11-11",
-      "release_year": 2026,
-      "release_quarter": "2026 Q4",
-      "summary": "서로가 첫 연애 상대인 9년차 커플이 결혼을 앞두고 다른 이성에 대한 미련을 남기지 않기 위해 각자 새로운 사람을 만나보는 '브레이크 타임'을 선언하며 벌어지는 이야기",
-      "content_type": "예능",
-      "genres": [
-        "예능",
-        "리얼리티 #로맨스"
-      ],
-      "rating": null,
-      "ott": "wavve",
-      "is_original": false,
-      "availability_status": null,
-      "source_badge": "W",
-      "trailer_url": null,
-      "_meta": {
-        "sources": {
-          "_all": "tvingads"
-        },
-        "confidence": "confirmed",
-        "last_updated": "2026-12-01",
-        "needs_review": false
-      }
-    },
-    {
-      "content_id": "tvingads-tving-그냥사람친구",
-      "title": "그냥 사람 친구",
-      "title_original": null,
-      "poster_url": "https://framerusercontent.com/images/TDQp1QyAS9WG6PTwOf6Z9TGG6G8.webp",
-      "cast": [
-        "이서진",
-        "한지민",
-        "김용건",
-        "박정수",
-        "주헌",
-        "정연"
-      ],
-      "release_date": "2026-11-27",
-      "release_year": 2026,
-      "release_quarter": "2026 Q4",
-      "summary": "오랜 시간 친구로 지내던 출연자들이 함께 여행하며 자유롭게 시간을 보내고 다양한 주제로 이야기를 나누는 프로그램",
-      "content_type": "예능",
-      "genres": [
-        "예능",
-        "리얼리티"
-      ],
-      "rating": "15",
-      "ott": "tving",
-      "is_original": true,
-      "availability_status": null,
-      "source_badge": "T ONLY",
-      "trailer_url": "https://youtu.be/pPuaR0mbqdk?si=TD90c2U6KdEF5dVw",
-      "_meta": {
-        "sources": {
-          "_all": "tvingads"
-        },
-        "confidence": "confirmed",
-        "last_updated": "2026-12-01",
-        "needs_review": false
-      }
-    },
-    {
-      "content_id": "tvingads-tving-유일무이로맨스",
-      "title": "유일무이 로맨스",
-      "title_original": null,
-      "poster_url": "https://framerusercontent.com/images/Xu7A4fxaBChfbPy0Z3bwyZxfwQ.webp",
-      "cast": [
-        "박수영",
-        "김현진",
-        "신현수",
-        "강나언"
-      ],
-      "release_date": "2026-11-09",
-      "release_year": 2026,
-      "release_quarter": "2026 Q4",
-      "summary": "평범한 취준생 공유일의 일상에 톱 배우 탁무이와 아이돌 류민이 침범해 오면서 벌어지는 사심 가득 로맨스",
-      "content_type": "드라마",
-      "genres": [
-        "드라마",
-        "로맨스 #코미디 #일상"
-      ],
-      "rating": "12",
-      "ott": "tving",
-      "is_original": true,
-      "availability_status": null,
-      "source_badge": "T ONLY",
-      "trailer_url": "https://youtu.be/3VP09po1XDY?si=aZRYiF3fnd8ihrNp",
-      "_meta": {
-        "sources": {
-          "_all": "tvingads"
-        },
-        "confidence": "confirmed",
-        "last_updated": "2026-12-01",
-        "needs_review": false
-      }
-    },
-    {
-      "content_id": "tvingads-tving-맛따라길따라대명이따라",
-      "title": "맛따라 길따라 대명이따라",
-      "title_original": null,
-      "poster_url": "https://framerusercontent.com/images/du1zvcn6nlsdCyUw6ISdofzBQgY.webp",
-      "cast": [
-        "김대명",
-        "박지환",
-        "공명"
-      ],
-      "release_date": "2026-10-23",
-      "release_year": 2026,
-      "release_quarter": "2026 Q4",
-      "summary": "맛집 찾아 전국을 누비던 '맛잘알' 김대명! 박지환X공명과 함께 맛집 사장님이 된다!?",
-      "content_type": "예능",
-      "genres": [
-        "예능",
-        "리얼리티"
-      ],
-      "rating": "15",
-      "ott": "tving",
-      "is_original": false,
-      "availability_status": null,
-      "source_badge": "T",
-      "trailer_url": "https://youtu.be/YgMrWpyEqPA?si=JlP3Nxspotw6uHAB",
-      "_meta": {
-        "sources": {
-          "_all": "tvingads"
-        },
-        "confidence": "confirmed",
-        "last_updated": "2026-12-01",
-        "needs_review": false
-      }
-    },
-    {
-      "content_id": "tvingads-tving-뜨거운안녕",
-      "title": "뜨거운 안녕",
-      "title_original": null,
-      "poster_url": "https://framerusercontent.com/images/5p63uZXPKxdMN2yoaoTtj7f0OmY.webp",
-      "cast": [
-        "강훈",
-        "조현철",
-        "김정진",
-        "이이담",
-        "문희",
-        "윤가이"
-      ],
-      "release_date": "2026-11-11",
-      "release_year": 2026,
-      "release_quarter": "2026 Q4",
-      "summary": "꿈을 향해 질주하던 '무명 개그만 삼인방'이 '정체불명 수상녀'를 만나 저마다의 내일을 찾아가는 뜨겁고도 아름다운 실패 청산 성장기",
-      "content_type": "드라마",
-      "genres": [
-        "드라마",
-        "성장 #청춘"
-      ],
-      "rating": null,
-      "ott": "tving",
-      "is_original": true,
-      "availability_status": null,
-      "source_badge": "T ONLY",
-      "trailer_url": "https://youtu.be/ngmiue3WlcU?si=qtx8VF4Ucx5hZDyF",
-      "_meta": {
-        "sources": {
-          "_all": "tvingads"
-        },
-        "confidence": "confirmed",
-        "last_updated": "2026-12-01",
-        "needs_review": false
-      }
-    },
-    {
-      "content_id": "tvingads-tving-연애기숙학교2기돌싱N모솔",
-      "title": "연애기숙학교 2기 돌싱N모솔",
-      "title_original": null,
-      "poster_url": "https://framerusercontent.com/images/tUJu0kLrSbSgyN1Z9UQoVHAzaN4.webp",
-      "cast": [
-        "채정안",
-        "김풍",
-        "넉살"
-      ],
-      "release_date": "2026-11-03",
-      "release_year": 2026,
-      "release_quarter": "2026 Q4",
-      "summary": "연애의 '끝'을 씁쓸하게 경험해 본 돌싱 여성들과 '시작'조차 해보지 못한 모태솔로 남성들이 '연애기숙학교'에 동반 입학해 짝을 찾는 파격적인 포맷의 예능 프로그램",
-      "content_type": "예능",
-      "genres": [
-        "예능",
-        "리얼리티 #로맨스"
-      ],
-      "rating": null,
-      "ott": "tving",
-      "is_original": false,
-      "availability_status": null,
-      "source_badge": "T",
-      "trailer_url": "https://youtu.be/LheWY1zGav4?si=KcNePIt8CKV70ovB",
-      "_meta": {
-        "sources": {
-          "_all": "tvingads"
-        },
-        "confidence": "confirmed",
-        "last_updated": "2026-12-01",
-        "needs_review": false
-      }
-    },
-    {
       "content_id": "tvingads-tving-양경십오일",
       "title": "양경십오일",
       "title_original": null,
@@ -2862,9 +2450,8 @@
       "release_year": 2026,
       "release_quarter": "2026 Q4",
       "summary": "유명 자사고의 전교 1등 저소득층 특별 장학생이 자신의 약점을 쥔 협박범의 대리수능을 보며 벌어지는 조작 범죄 스릴러",
-      "content_type": "더보기",
+      "content_type": "드라마",
       "genres": [
-        "더보기",
         "드라마",
         "학원 #스릴러"
       ],
@@ -2879,29 +2466,27 @@
           "_all": "tvingads"
         },
         "confidence": "confirmed",
-        "last_updated": "2026-12-01",
+        "last_updated": "2026-12-02",
         "needs_review": false
       }
     },
     {
-      "content_id": "tvingads-tving-두번째시그널",
-      "title": "두번째 시그널",
+      "content_id": "tvingads-tving-보검매직컬2",
+      "title": "보검매직컬2",
       "title_original": null,
-      "poster_url": "https://framerusercontent.com/images/xf9xZobHneNFsZjGmpOVcwSTLc.webp",
+      "poster_url": "https://framerusercontent.com/images/Y9qdYJ3eRcDeSL5Dy3ChGFVIcJI.webp",
       "cast": [
-        "김혜수",
-        "조진웅",
-        "이제훈",
-        "안재홍"
+        "박보검",
+        "이상이"
       ],
-      "release_date": null,
-      "release_year": null,
-      "release_quarter": null,
-      "summary": "가금지 : 두 번째 삶, 황궁에 들다",
-      "content_type": "드라마",
+      "release_date": "2026-11-29",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": null,
+      "content_type": "예능",
       "genres": [
-        "드라마",
-        "스릴러"
+        "예능",
+        "리얼리티 #힐링"
       ],
       "rating": "15",
       "ott": "tving",
@@ -2914,7 +2499,386 @@
           "_all": "tvingads"
         },
         "confidence": "confirmed",
-        "last_updated": "2026-12-01",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-tving-무쇠소녀단3",
+      "title": "무쇠소녀단3",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/HINRlQyjaKEKa1dZsVa88QoE.webp",
+      "cast": [
+        "설인아",
+        "금새록",
+        "한지현",
+        "연우",
+        "김동현"
+      ],
+      "release_date": "2026-11-26",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": "달려라! 추월하라! 그리고 허벅지가 터질 때까지 버텨라! 무쇠소녀단의 피, 땀, 눈물이 담긴 빙판 위 쇼트트랙 도전기! 과연 무쇠소녀단은 5개월 만에 쇼트트랙 계주 금메달을 차지할 수 있을까?",
+      "content_type": "예능",
+      "genres": [
+        "예능",
+        "서바이벌"
+      ],
+      "rating": null,
+      "ott": "tving",
+      "is_original": false,
+      "availability_status": null,
+      "source_badge": "T",
+      "trailer_url": "https://youtu.be/E6IHv8jXl6A?si=_82rEdlddLlS4QYR",
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-tving-문무",
+      "title": "문무",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/HM90TbXtonQmb08rKdJLEXLnk.webp",
+      "cast": [
+        "이현욱",
+        "장혁",
+        "김강우",
+        "박성웅",
+        "정웅인",
+        "조성하"
+      ],
+      "release_date": "2026-11-14",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": "600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마",
+      "content_type": "드라마",
+      "genres": [
+        "드라마",
+        "시대극 #역사"
+      ],
+      "rating": "15",
+      "ott": "tving",
+      "is_original": false,
+      "availability_status": null,
+      "source_badge": "T/W",
+      "trailer_url": "https://youtu.be/QjRZooK6nRg?si=_B3I5pQcbyrZxQp1",
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-wavve-문무",
+      "title": "문무",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/HM90TbXtonQmb08rKdJLEXLnk.webp",
+      "cast": [
+        "이현욱",
+        "장혁",
+        "김강우",
+        "박성웅",
+        "정웅인",
+        "조성하"
+      ],
+      "release_date": "2026-11-14",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": "600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마",
+      "content_type": "드라마",
+      "genres": [
+        "드라마",
+        "시대극 #역사"
+      ],
+      "rating": "15",
+      "ott": "wavve",
+      "is_original": false,
+      "availability_status": null,
+      "source_badge": "T/W",
+      "trailer_url": "https://youtu.be/QjRZooK6nRg?si=_B3I5pQcbyrZxQp1",
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-tving-신인감독김연경2",
+      "title": "신인감독 김연경2",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/xUGrbkTzq2mrpjdtoJ4DQb7Ccfo.webp",
+      "cast": [],
+      "release_date": "2026-10-11",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": "신인감독' 김연경이 이제는 '경력감독'이 되어 돌아왔다! 더 막강해진 상대와 치열하게 맞서 원더독스의 가치를 세상에 증명하라!",
+      "content_type": "예능",
+      "genres": [
+        "예능",
+        "스포츠 #서바이벌",
+        "김연경"
+      ],
+      "rating": null,
+      "ott": "tving",
+      "is_original": false,
+      "availability_status": null,
+      "source_badge": "전체/T/W",
+      "trailer_url": "https://youtu.be/rZG6EjRwHXc?si=rKXCwEZRAr2JMtEq",
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-wavve-신인감독김연경2",
+      "title": "신인감독 김연경2",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/xUGrbkTzq2mrpjdtoJ4DQb7Ccfo.webp",
+      "cast": [],
+      "release_date": "2026-10-11",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": "신인감독' 김연경이 이제는 '경력감독'이 되어 돌아왔다! 더 막강해진 상대와 치열하게 맞서 원더독스의 가치를 세상에 증명하라!",
+      "content_type": "예능",
+      "genres": [
+        "예능",
+        "스포츠 #서바이벌",
+        "김연경"
+      ],
+      "rating": null,
+      "ott": "wavve",
+      "is_original": false,
+      "availability_status": null,
+      "source_badge": "전체/T/W",
+      "trailer_url": "https://youtu.be/rZG6EjRwHXc?si=rKXCwEZRAr2JMtEq",
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-wavve-내새끼의연애3",
+      "title": "내 새끼의 연애3",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/gaU6hgquybGdkigZZ6Z9vycSuYM.webp",
+      "cast": [],
+      "release_date": "2026-11-11",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": "서로가 첫 연애 상대인 9년차 커플이 결혼을 앞두고 다른 이성에 대한 미련을 남기지 않기 위해 각자 새로운 사람을 만나보는 '브레이크 타임'을 선언하며 벌어지는 이야기",
+      "content_type": "예능",
+      "genres": [
+        "예능",
+        "리얼리티 #로맨스"
+      ],
+      "rating": null,
+      "ott": "wavve",
+      "is_original": false,
+      "availability_status": null,
+      "source_badge": "W",
+      "trailer_url": null,
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-tving-그냥사람친구",
+      "title": "그냥 사람 친구",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/TDQp1QyAS9WG6PTwOf6Z9TGG6G8.webp",
+      "cast": [
+        "이서진",
+        "한지민",
+        "김용건",
+        "박정수",
+        "주헌",
+        "정연"
+      ],
+      "release_date": "2026-11-27",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": "오랜 시간 친구로 지내던 출연자들이 함께 여행하며 자유롭게 시간을 보내고 다양한 주제로 이야기를 나누는 프로그램",
+      "content_type": "예능",
+      "genres": [
+        "예능",
+        "리얼리티"
+      ],
+      "rating": "15",
+      "ott": "tving",
+      "is_original": true,
+      "availability_status": null,
+      "source_badge": "T ONLY",
+      "trailer_url": "https://youtu.be/pPuaR0mbqdk?si=TD90c2U6KdEF5dVw",
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-tving-유일무이로맨스",
+      "title": "유일무이 로맨스",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/Xu7A4fxaBChfbPy0Z3bwyZxfwQ.webp",
+      "cast": [
+        "박수영",
+        "김현진",
+        "신현수",
+        "강나언"
+      ],
+      "release_date": "2026-11-09",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": "평범한 취준생 공유일의 일상에 톱 배우 탁무이와 아이돌 류민이 침범해 오면서 벌어지는 사심 가득 로맨스",
+      "content_type": "드라마",
+      "genres": [
+        "드라마",
+        "로맨스 #코미디 #일상"
+      ],
+      "rating": "12",
+      "ott": "tving",
+      "is_original": true,
+      "availability_status": null,
+      "source_badge": "T ONLY",
+      "trailer_url": "https://youtu.be/3VP09po1XDY?si=aZRYiF3fnd8ihrNp",
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-tving-맛따라길따라대명이따라",
+      "title": "맛따라 길따라 대명이따라",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/du1zvcn6nlsdCyUw6ISdofzBQgY.webp",
+      "cast": [
+        "김대명",
+        "박지환",
+        "공명"
+      ],
+      "release_date": "2026-10-23",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": "맛집 찾아 전국을 누비던 '맛잘알' 김대명! 박지환X공명과 함께 맛집 사장님이 된다!?",
+      "content_type": "예능",
+      "genres": [
+        "예능",
+        "리얼리티"
+      ],
+      "rating": "15",
+      "ott": "tving",
+      "is_original": false,
+      "availability_status": null,
+      "source_badge": "T",
+      "trailer_url": "https://youtu.be/YgMrWpyEqPA?si=JlP3Nxspotw6uHAB",
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-tving-뜨거운안녕",
+      "title": "뜨거운 안녕",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/5p63uZXPKxdMN2yoaoTtj7f0OmY.webp",
+      "cast": [
+        "강훈",
+        "조현철",
+        "김정진",
+        "이이담",
+        "문희",
+        "윤가이"
+      ],
+      "release_date": "2026-11-11",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": "꿈을 향해 질주하던 '무명 개그만 삼인방'이 '정체불명 수상녀'를 만나 저마다의 내일을 찾아가는 뜨겁고도 아름다운 실패 청산 성장기",
+      "content_type": "드라마",
+      "genres": [
+        "드라마",
+        "성장 #청춘"
+      ],
+      "rating": null,
+      "ott": "tving",
+      "is_original": true,
+      "availability_status": null,
+      "source_badge": "T ONLY",
+      "trailer_url": "https://youtu.be/ngmiue3WlcU?si=qtx8VF4Ucx5hZDyF",
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-tving-연애기숙학교2기돌싱N모솔",
+      "title": "연애기숙학교 2기 돌싱N모솔",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/tUJu0kLrSbSgyN1Z9UQoVHAzaN4.webp",
+      "cast": [
+        "채정안",
+        "김풍",
+        "넉살"
+      ],
+      "release_date": "2026-11-03",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": "연애의 '끝'을 씁쓸하게 경험해 본 돌싱 여성들과 '시작'조차 해보지 못한 모태솔로 남성들이 '연애기숙학교'에 동반 입학해 짝을 찾는 파격적인 포맷의 예능 프로그램",
+      "content_type": "예능",
+      "genres": [
+        "예능",
+        "리얼리티 #로맨스"
+      ],
+      "rating": null,
+      "ott": "tving",
+      "is_original": false,
+      "availability_status": null,
+      "source_badge": "T",
+      "trailer_url": "https://youtu.be/LheWY1zGav4?si=KcNePIt8CKV70ovB",
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
         "needs_review": false
       }
     },
@@ -2934,8 +2898,9 @@
       "release_year": 2026,
       "release_quarter": "2026 Q4",
       "summary": "나가고 싶다, 미친듯이! 겁은 많지만 누구보다 탈출에 진심인 6인의 탈출러들, 이번엔 괴담이다! 익스트림 탈출 어드벤처",
-      "content_type": "협찬",
+      "content_type": "더보기",
       "genres": [
+        "더보기",
         "협찬",
         "예능",
         "추리 #서스펜스"
@@ -2951,7 +2916,7 @@
           "_all": "tvingads"
         },
         "confidence": "confirmed",
-        "last_updated": "2026-12-01",
+        "last_updated": "2026-12-02",
         "needs_review": false
       }
     },
@@ -2986,7 +2951,104 @@
           "_all": "tvingads"
         },
         "confidence": "confirmed",
-        "last_updated": "2026-12-01",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-tving-복면가왕:황금마스크",
+      "title": "복면가왕 : 황금마스크",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/XMcyLlcqhA3JNvQZ9e0Bv0amGlQ.jpg",
+      "cast": [],
+      "release_date": "2026-12-06",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": "복면 가수들이 가왕의 상징인 '황금마스크'를 차지하기 위해 경쟁을 펼치는 프로그램",
+      "content_type": "예능",
+      "genres": [
+        "예능",
+        "음악예능",
+        "김성주"
+      ],
+      "rating": "12",
+      "ott": "tving",
+      "is_original": false,
+      "availability_status": null,
+      "source_badge": "T",
+      "trailer_url": "https://youtu.be/YQJC0-LZ6Fk?si=JJ6hl-WsHU6ZAcB1",
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-tving-매영신포:깨어난망자들",
+      "title": "매영신포 : 깨어난 망자들",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/aP61v7x8UYvsBF6ymUmuwvQWXgk.jpg",
+      "cast": [
+        "라운희",
+        "방일륜"
+      ],
+      "release_date": "2026-12-07",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": null,
+      "content_type": "드라마",
+      "genres": [
+        "드라마",
+        "사극/시대극"
+      ],
+      "rating": "15",
+      "ott": "tving",
+      "is_original": false,
+      "availability_status": null,
+      "source_badge": "T",
+      "trailer_url": null,
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-tving-천사낭자소표사:나의보디가드신부",
+      "title": "천사낭자소표사 : 나의 보디가드 신부",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/vjoJ903OOgFOEObki5zJWDJsVDQ.jpg",
+      "cast": [
+        "임칠여",
+        "유욱함"
+      ],
+      "release_date": "2026-12-08",
+      "release_year": 2026,
+      "release_quarter": "2026 Q4",
+      "summary": "운경 소씨 표국의 소열교는 데릴사위를 구하다 영안 서생 정기와 가짜 혼례를 올리고 계약 부부가 된다. 두 사람은 서로의 마음을 확인하지만, 태사 일가의 방해로 헤어진다. 이후 소열교는 호송길에 습격당해 정기에 대한 기억을 잃지만 정기의 정성으로 기억을 되찾는다. 두 사람은 낭송회에서 태사의 역모를 막아 내고, 영안에서 정식으로 혼례를 올려 진짜 부부가 된다.",
+      "content_type": "드라마",
+      "genres": [
+        "드라마",
+        "로맨스"
+      ],
+      "rating": "15",
+      "ott": "tving",
+      "is_original": false,
+      "availability_status": null,
+      "source_badge": "T",
+      "trailer_url": null,
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
         "needs_review": false
       }
     },
@@ -3021,7 +3083,42 @@
           "_all": "tvingads"
         },
         "confidence": "confirmed",
-        "last_updated": "2026-12-01",
+        "last_updated": "2026-12-02",
+        "needs_review": false
+      }
+    },
+    {
+      "content_id": "tvingads-tving-두번째시그널",
+      "title": "두번째 시그널",
+      "title_original": null,
+      "poster_url": "https://framerusercontent.com/images/xf9xZobHneNFsZjGmpOVcwSTLc.webp",
+      "cast": [
+        "김혜수",
+        "조진웅",
+        "이제훈",
+        "안재홍"
+      ],
+      "release_date": null,
+      "release_year": null,
+      "release_quarter": null,
+      "summary": "가금지 : 두 번째 삶, 황궁에 들다",
+      "content_type": "드라마",
+      "genres": [
+        "드라마",
+        "스릴러"
+      ],
+      "rating": "15",
+      "ott": "tving",
+      "is_original": true,
+      "availability_status": null,
+      "source_badge": "T ONLY",
+      "trailer_url": null,
+      "_meta": {
+        "sources": {
+          "_all": "tvingads"
+        },
+        "confidence": "confirmed",
+        "last_updated": "2026-12-02",
         "needs_review": false
       }
     },
@@ -3056,7 +3153,7 @@
           "_all": "tvingads"
         },
         "confidence": "confirmed",
-        "last_updated": "2026-12-01",
+        "last_updated": "2026-12-02",
         "needs_review": false
       }
     },
@@ -3409,7 +3506,7 @@
           "_all": "tvingads"
         },
         "confidence": "confirmed",
-        "last_updated": "2026-12-01",
+        "last_updated": "2026-12-02",
         "needs_review": false
       }
     }
